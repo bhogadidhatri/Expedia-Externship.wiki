@@ -20,4 +20,5 @@ In this project, I have to conduct a deep dive on key players in the travel indu
 Week 5: Insights and Presentation
 In this project, I synthesized my research and findings into a concise presentation of slides to help Expedia Group's Media Solutions generate a greater understanding of market conditions to make informed decisions about what investments they should make, their product offering, capabilities, emerging tech, pricing model/strategy, etc.
 
-[Presentation link](https://www.loom.com/share/5a79fba688ba4c5c972e4d5cb90ffa0e?sid=72b5f063-1cac-4dcb-8512-543d28b69697)
+[Video Presentation link](https://www.loom.com/share/5a79fba688ba4c5c972e4d5cb90ffa0e?sid=72b5f063-1cac-4dcb-8512-543d28b69697)
+[Presentation link](https://docs.google.com/presentation/d/1eLA1ebS6RciHxaWGmk7nVxVFOSjisDlyXA2B-sWV0cE/edit?usp=sharing)
